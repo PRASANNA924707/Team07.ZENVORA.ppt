@@ -1,0 +1,61 @@
+:root{--bg:#fff;--fg:#111;--muted:#666;--line:#d8d8d8;--soft:#f3f3f3}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif}
+body{overflow:hidden}
+.deck{height:100dvh;width:100%;position:relative}
+.slide{display:none;min-height:100%;height:100%;padding:clamp(28px,5vw,76px) clamp(24px,7vw,110px) 88px;overflow:auto;animation:appear .28s ease}
+.slide.active{display:flex;flex-direction:column}
+@keyframes appear{from{opacity:.25;transform:translateY(8px)}to{opacity:1;transform:none}}
+.kicker{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:18px}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.5rem,6vw,5.6rem);line-height:.98;letter-spacing:-.055em;margin-bottom:18px}
+h2{font-size:clamp(2rem,4.3vw,4rem);line-height:1.02;letter-spacing:-.04em;margin-bottom:26px}
+h3{font-size:1.08rem;margin-bottom:9px}
+p,li{font-size:clamp(1rem,1.45vw,1.22rem);line-height:1.58;color:#292929}
+.lead{font-size:clamp(1.15rem,2vw,1.55rem);line-height:1.5;max-width:900px}
+.rule{height:3px;width:76px;background:#111;margin:8px 0 28px}
+.cover{justify-content:center;align-items:flex-start}
+.cover .brand{font-size:1rem;font-weight:800;letter-spacing:.28em;border:1px solid #111;padding:10px 15px;display:inline-block;margin-bottom:35px}
+.cover h1 span{display:block;font-weight:400}
+.cover .sub{font-size:clamp(1.1rem,2vw,1.5rem);letter-spacing:.04em;margin:14px 0 25px}
+.product{width:min(680px,85vw);max-height:35vh;object-fit:contain;object-position:left center;filter:grayscale(1);border:1px solid var(--line);padding:8px;background:#fff;margin:4px 0 18px}
+.meta{font-size:.9rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:10px}
+.panel{border:1px solid #bdbdbd;padding:22px 24px;background:#fff}
+.panel p:last-child{margin-bottom:0}
+.panel ul{padding-left:20px;margin-bottom:0}
+.panel li{margin:5px 0}
+.number{font-size:2.2rem;font-weight:800;letter-spacing:-.06em;margin-bottom:12px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.step{border:1px solid #222;padding:18px 14px;min-height:112px;display:flex;flex-direction:column;justify-content:space-between}
+.step b{font-size:1rem}
+.step small{color:var(--muted);line-height:1.4;font-size:.86rem}
+.arrow{text-align:center;font-size:1.4rem;margin-top:8px}
+.pillrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.pill{border:1px solid #222;padding:10px 14px;font-size:.95rem;font-weight:700}
+.team{width:100%;border-collapse:collapse;margin-top:8px}
+.team th,.team td{border:1px solid #999;text-align:left;padding:13px 14px;font-size:clamp(.88rem,1.2vw,1rem)}
+.team th{background:#eee;font-weight:800}
+.section-subtitle{margin-top:28px}\n.goal span{font-weight:400}\n.quote{font-size:clamp(1.35rem,2.5vw,2rem);line-height:1.4;font-weight:700;max-width:900px;border-left:4px solid #111;padding-left:24px;margin:18px 0}
+.goal{border:2px solid #111;padding:22px 26px;font-size:clamp(1.2rem,2vw,1.65rem);font-weight:800;margin-top:auto}
+.footer{position:fixed;bottom:0;left:0;right:0;height:62px;border-top:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,58px);z-index:5}
+.controls{display:flex;align-items:center;gap:10px}
+button{background:#111;color:#fff;border:1px solid #111;padding:10px 16px;font-weight:700;cursor:pointer;font-size:.9rem}
+button.secondary{background:#fff;color:#111}
+button:focus-visible{outline:3px solid #777;outline-offset:3px}
+.counter{font-size:.9rem;color:#555;min-width:56px;text-align:center;font-variant-numeric:tabular-nums}
+.progress{height:3px;position:fixed;bottom:62px;left:0;background:#111;width:12.5%;z-index:6;transition:width .2s}
+.hint{font-size:.8rem;color:#777}
+@media(max-width:700px){
+ .slide{padding:30px 22px 92px}
+ .grid{grid-template-columns:1fr}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .team th,.team td{padding:9px 7px;font-size:.78rem}
+ .product{width:100%;max-height:28vh}
+ .footer{height:58px}.progress{bottom:58px}
+ .hint{display:none}
+}
+@media print{
+ body{overflow:visible}.deck{height:auto}.slide,.slide.active{display:flex!important;min-height:100vh;page-break-after:always}
+ .footer,.progress{display:none}
+}
