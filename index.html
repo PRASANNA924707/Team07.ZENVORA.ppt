@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MEDICARE — Smart Medicine Reminder Box | ZENVORA project presentation">
+  <title>MEDICARE | ZENVORA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="deck" aria-label="MEDICARE project slide presentation">
+    <section class="slide active cover">
+      <div class="brand">ZENVORA</div>
+      <div class="kicker">Innovision AP 2026 · Project Presentation</div>
+      <h1>MEDICARE<span>Smart Medicine<br>Reminder Box</span></h1>
+      <div class="rule"></div>
+      <img class="product" src="assets/medicare-product.png" alt="MEDICARE smart medicine reminder box and companion phone screen">
+      <p class="sub">A simple, organized reminder system for daily medicine schedules.</p>
+      <div class="meta">Team ZENVORA · CSM · KIET_W</div>
+    </section>
+
+    <section class="slide">
+      <div class="kicker">01 / The challenge</div>
+      <h2>Problem Statement</h2><div class="rule"></div>
+      <p class="lead">Many people, especially elderly individuals and patients who take medicines daily, often forget to take their medicines at the correct time.</p>
+      <div class="grid">
+        <article class="panel"><div class="number">01</div><h3>Missed timings</h3><p>Daily routines can make it difficult to remember every scheduled dose.</p></article>
+        <article class="panel"><div class="number">02</div><h3>Schedule confusion</h3><p>People may get confused about which medicine should be taken in the morning, afternoon, or night.</p></article>
+        <article class="panel"><div class="number">03</div><h3>Memory difficulties</h3><p>Some elderly users may find it harder to remember multiple medicine timings.</p></article>
+        <article class="panel"><div class="number">04</div><h3>Need for organization</h3><p>Different tablets and schedules can be difficult to manage without a clear system.</p></article>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="kicker">02 / Our approach</div>
+      <h2>Proposed Solution</h2><div class="rule"></div>
+      <p class="lead"><b>MEDICARE</b> is an electronic medicine reminder system designed to help users follow their daily medicine schedule.</p>
+      <div class="grid">
+        <article class="panel"><h3>Timed reminders</h3><p>Users can set medicine timings such as 8:00 AM, 1:00 PM, and 9:00 PM.</p></article>
+        <article class="panel"><h3>Sound and light alerts</h3><p>A buzzer and LED lights alert users when a scheduled reminder arrives.</p></article>
+        <article class="panel"><h3>LCD display</h3><p>The display shows the medicine reminder and the scheduled time.</p></article>
+        <article class="panel"><h3>Separate compartments</h3><p>Dedicated sections help organize medicines by morning, afternoon, and night.</p></article>
+      </div>
+      <div class="pillrow"><span class="pill">BUZZER</span><span class="pill">LED LIGHTS</span><span class="pill">LCD DISPLAY</span><span class="pill">MEDICINE COMPARTMENTS</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="kicker">03 / How it works</div>
+      <h2>Architecture Blueprint</h2><div class="rule"></div>
+      <p class="lead">The user sets medicine timings. The controller manages the schedule and activates the reminder outputs.</p>
+      <div class="steps">
+        <div class="step"><b>01 · User</b><small>Sets medicine timings</small></div>
+        <div class="step"><b>02 · Input / Setting</b><small>Buttons or keypad</small></div>
+        <div class="step"><b>03 · Microcontroller</b><small>Controls time and reminder schedule</small></div>
+        <div class="step"><b>04 · Outputs</b><small>Sound, light, and display alerts</small></div>
+      </div>
+      <div class="arrow">↓</div>
+      <div class="panel"><h3>Medicine compartments</h3><p>Morning &nbsp; | &nbsp; Afternoon &nbsp; | &nbsp; Night</p></div>
+      <div class="grid">
+        <article class="panel"><h3>Key components</h3><ul><li>Microcontroller (e.g., Arduino / ESP32)</li><li>RTC module for accurate timing</li><li>Buzzer, LED lights, and LCD display</li></ul></article>
+        <article class="panel"><h3>User controls</h3><ul><li>Push buttons for setting timings</li><li>Separate medicine compartments</li><li>Reminder schedule management</li></ul></article>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="kicker">04 / Intelligent assistance</div>
+      <h2>Role of AI in the Solution</h2><div class="rule"></div>
+      <p class="lead">AI can make MEDICARE smarter by learning a user's medicine habits and providing personalized reminders.</p>
+      <div class="grid">
+        <article class="panel"><h3>Habit tracking</h3><p>Track medicine-taking patterns over time.</p></article>
+        <article class="panel"><h3>Missed-dose alerts</h3><p>Identify a missed reminder event and notify a caregiver when configured.</p></article>
+        <article class="panel"><h3>Voice assistance</h3><p>Support voice-based reminders in a future version.</p></article>
+        <article class="panel"><h3>Smart scheduling</h3><p>Explore personalized reminder schedules based on user routines.</p></article>
+      </div>
+      <p class="meta" style="margin-top:22px">AI features are proposed future enhancements, not confirmed current hardware capabilities.</p>
+    </section>
+
+    <section class="slide">
+      <div class="kicker">05 / Technology roadmap</div>
+      <h2>Tools &amp; Future Development</h2><div class="rule"></div>
+      <div class="grid">
+        <article class="panel"><h3>IBM Tools / Labs</h3><p>We have not used IBM Tools or Labs for this project yet. We are interested in exploring IBM Cloud and Watson services in the future.</p></article>
+        <article class="panel"><h3>IBM BOB</h3><p>We have not used IBM BOB for the project yet. The current project is based on a smart medicine reminder system; we would like to explore IBM BOB in the future.</p></article>
+      </div>
+      <h3 class="section-subtitle">Future Development</h3>
+      <ul>
+        <li>Develop a mobile application.</li><li>Add voice reminders and smart sensors.</li>
+        <li>Explore mobile notifications and caregiver alerts.</li>
+        <li>Investigate AI-assisted pattern analysis and reminder personalization.</li>
+      </ul>
+    </section>
+
+    <section class="slide">
+      <div class="kicker">06 / Why we chose this problem</div>
+      <h2>Our Inspiration</h2><div class="rule"></div>
+      <p class="quote">“We wanted to make daily medicine routines easier to remember and simpler to manage.”</p>
+      <p class="lead">We noticed that our grandparent sometimes forgot to take medicines at the correct time. She takes multiple medicines daily and can sometimes get confused about which tablet to take and when.</p>
+      <div class="grid">
+        <article class="panel"><h3>What we observed</h3><p>Managing several medicines and their timings can be challenging for elderly people and daily medicine users.</p></article>
+        <article class="panel"><h3>What inspired us</h3><p>This real-life experience encouraged us to develop MEDICARE — a smart reminder box to support easier medicine management.</p></article>
+      </div>
+      <div class="goal">OUR GOAL<br><span>To build a smart, caring solution for a healthier tomorrow.</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="kicker">07 / The people behind the project</div>
+      <h2>Team ZENVORA</h2><div class="rule"></div>
+      <p class="lead">A CSM team project from KIET_W.</p>
+      <table class="team">
+        <thead><tr><th>Team Member</th><th>Department / Year</th><th>Institution</th></tr></thead>
+        <tbody>
+          <tr><td>G. Thripurambica</td><td>CSM / 2nd Year</td><td>KIET_W</td></tr>
+          <tr><td>P. Prasanna</td><td>CSM / 2nd Year</td><td>KIET_W</td></tr>
+          <tr><td>N. Poojitha Dhanasri</td><td>CSM / 2nd Year</td><td>KIET_W</td></tr>
+          <tr><td>N. Sravani</td><td>CSM / 2nd Year</td><td>KIET_W</td></tr>
+        </tbody>
+      </table>
+      <div class="goal">MEDICARE — making medicine schedules easier to follow.</div>
+    </section>
+  </main>
+
+  <div class="progress" id="progress"></div>
+  <footer class="footer">
+    <div><b>ZENVORA</b> <span class="hint"> · Use ← → keys to navigate</span></div>
+    <div class="controls">
+      <button class="secondary" id="prev" aria-label="Previous slide">←</button>
+      <span class="counter" id="counter" aria-live="polite">1 / 8</span>
+      <button id="next" aria-label="Next slide">→</button>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
